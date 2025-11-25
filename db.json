@@ -1,0 +1,68 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Men’s Casual Summer Shorts",
+      "price": 100,
+      "description": "These men’s casual summer shorts are made from ultra-lightweight and breathable fabric designed to keep you cool throughout the day. Suitable for running, gym sessions, beach trips, or everyday casual wear. Features an adjustable waistband for comfort, quick-dry technology, and flexible material that allows full freedom of movement.",
+      "rate": 4.5,
+      "image": "/images/1.png"
+    },
+    {
+      "id": 2,
+      "title": "Travel Duffel Bag",
+      "price": 200,
+      "description": "A heavy-duty travel duffel bag built with durable, water-resistant materials. Includes multiple compartments for organized packing, a reinforced bottom for extra strength, and padded handles for comfortable carrying. Ideal for gym use, weekend travels, business trips, and outdoor activities, offering excellent storage and long-lasting performance.",
+      "rate": 4.5,
+      "image": "/images/2.webp"
+    },
+    {
+      "id": 3,
+      "title": "Sports Backpack",
+      "price": 500,
+      "description": "This waterproof sports backpack features a modern athletic design with spacious storage capacity. Built with tear-resistant materials, it includes multiple pockets for laptops, water bottles, accessories, and workout gear. Perfect for school, hiking, travel, or daily commuting, providing comfort through padded shoulder straps and breathable back padding.",
+      "rate": 4.1,
+      "image": "/images/3.webp"
+    },
+    {
+      "id": 4,
+      "title": "Breathable Running Shoes",
+      "price": 400,
+      "description": "These running shoes are engineered using high-quality breathable knit fabric to provide maximum ventilation and comfort during long workouts. Designed with shock-absorbing soles for reduced impact, slip-resistant traction for stability, and a lightweight build to enhance running performance. Suitable for training, walking, or casual daily use.",
+      "rate": 4.2,
+      "image": "/images/4.webp"
+    },
+    {
+      "id": 5,
+      "title": "Sport Performance Cap",
+      "price": 500,
+      "description": "A premium performance cap crafted with moisture-wicking technology that keeps sweat away from your face during intense activities. Features breathable mesh panels for airflow, an adjustable strap for a secure fit, and a lightweight design ideal for running, cycling, hiking, and all outdoor sports. Provides excellent sun protection for everyday use.",
+      "rate": 4.3,
+      "image": "/images/5.webp"
+    },
+    {
+      "id": 6,
+      "title": "Smart Watch Series X",
+      "price": 600,
+      "description": "The Smart Watch Series X comes with a full HD touch display, advanced health sensors, and an elegant, water-resistant design. Includes heart-rate tracking, sleep monitoring, sports modes, Bluetooth notifications, and long-lasting battery life. Perfect for fitness enthusiasts and professionals who want a stylish smart companion for daily life.",
+      "rate": 4.4,
+      "image": "/images/6.webp"
+    },
+    {
+      "id": 7,
+      "title": "Classic Polarized Sunglasses",
+      "price": 300,
+      "description": "These classic polarized sunglasses feature UV400 protection lenses that reduce glare and enhance visual clarity. Built with a durable yet lightweight frame suitable for long hours of use. Ideal for driving, sports, traveling, or everyday wear, offering a stylish timeless look and ultimate comfort throughout the day.",
+      "rate": 4.5,
+      "image": "/images/7.webp"
+    },
+    {
+      "id": 8,
+      "title": "Men’s Athletic Tank Top",
+      "price": 400,
+      "description": "A premium-quality athletic tank top specially designed for high-performance workouts. Made with flexible, breathable, and sweat-resistant fabric that keeps you dry and comfortable. Perfect for gym training, running, CrossFit, or casual athletic wear. The fitted cut enhances athletic physique while allowing full movement without restrictions.",
+      "rate": 4.6,
+      "image": "/images/8.png"
+    }
+  ]
+}
